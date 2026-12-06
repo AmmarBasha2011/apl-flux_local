@@ -1,0 +1,115 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "فلوكس_لوكال_هيلم_خيارات",
+   "path": "flux_local.helm.Options"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_ريبوسيتوري_إعداد",
+   "path": "flux_local.helm.RepositoryConfig"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_لوكال_جيت_ريبوسيتوري",
+   "path": "flux_local.helm.LocalGitRepository"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_هيلم",
+   "path": "flux_local.helm.Helm"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_هيلم_أضف_ريبو",
+   "path": "flux_local.helm.Helm.add_repo"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_هيلم_أضف_ريبوس",
+   "path": "flux_local.helm.Helm.add_repos"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_هيلم_تيمبلات",
+   "path": "flux_local.helm.Helm.template"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_هيلم_حدّث",
+   "path": "flux_local.helm.Helm.update"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_هيلم_هل_ينفاليد_لوكال_مسار",
+   "path": "flux_local.helm.Helm.is_invalid_local_path"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_يمبتي_ريجيستري_إعداد_ملف",
+   "path": "flux_local.helm.empty_registry_config_file"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_CRD_KIND",
+   "path": "flux_local.helm.CRD_KIND"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_GIT_ريبوسيتوري",
+   "path": "flux_local.helm.GIT_REPOSITORY"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_HELM_BIN",
+   "path": "flux_local.helm.HELM_BIN"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_HELM_REPO_KIND",
+   "path": "flux_local.helm.HELM_REPO_KIND"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_OCI_ريبوسيتوري",
+   "path": "flux_local.helm.OCI_REPOSITORY"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_REPO_TYPE_OCI",
+   "path": "flux_local.helm.REPO_TYPE_OCI"
+  },
+  {
+   "name": "فلوكس_لوكال_هيلم_سيكريت_KIND",
+   "path": "flux_local.helm.SECRET_KIND"
+  }
+ ],
+ "words_after": 405,
+ "funcs": 341,
+ "consts": 64,
+ "import_modules": [
+  "flux_local",
+  "flux_local.command",
+  "flux_local.config",
+  "flux_local.context",
+  "flux_local.exceptions",
+  "flux_local.git_repo",
+  "flux_local.helm_controller.artifact",
+  "flux_local.helm_controller.controller",
+  "flux_local.image",
+  "flux_local.kustomize",
+  "flux_local.kustomize_controller.artifact",
+  "flux_local.kustomize_controller.controller",
+  "flux_local.manifest",
+  "flux_local.orchestrator.loader",
+  "flux_local.orchestrator.orchestrator",
+  "flux_local.resource_diff",
+  "flux_local.source_controller.artifact",
+  "flux_local.source_controller.cache",
+  "flux_local.source_controller.controller",
+  "flux_local.source_controller.git",
+  "flux_local.source_controller.oci",
+  "flux_local.source_controller.secret",
+  "flux_local.store.artifact",
+  "flux_local.store.in_memory",
+  "flux_local.store.status",
+  "flux_local.store.store",
+  "flux_local.store.watcher",
+  "flux_local.task.context",
+  "flux_local.task.service",
+  "flux_local.tool.build",
+  "flux_local.tool.build_kustomization",
+  "flux_local.tool.diagnostics",
+  "flux_local.tool.diff",
+  "flux_local.tool.format",
+  "flux_local.tool.get",
+  "flux_local.tool.selector",
+  "flux_local.values",
+  "flux_local.visitor"
+ ]
+}
