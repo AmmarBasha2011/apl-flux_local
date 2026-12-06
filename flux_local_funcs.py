@@ -313,8 +313,6 @@ FLUX_LOCAL_FUNCS = {
     "فلوكس_لوكال_مانيفيست_هيلم_ريليس_إلى_قاموس": "flux_local.manifest.HelmRelease.to_dict",
     "فلوكس_لوكال_مانيفيست_هيلم_ريليس_بارس_دوك": "flux_local.manifest.HelmRelease.parse_doc",
     "فلوكس_لوكال_مانيفيست_هيلم_ريليس_فروم_قاموس": "flux_local.manifest.HelmRelease.from_dict",
-    "فلوكس_لوكال_هيلم_خيارات": "flux_local.helm.Options",
-    "فلوكس_لوكال_هيلم_ريبوسيتوري_إعداد": "flux_local.helm.RepositoryConfig",
     "فلوكس_لوكال_هيلم_كونترولير_ارتيفاكت_هيلم_ريليس_ارتيفاكت": "flux_local.helm_controller.artifact.HelmReleaseArtifact",
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_ريليس_كونترولير": "flux_local.helm_controller.controller.HelmReleaseController",
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_ريليس_كونترولير_أغلق": "flux_local.helm_controller.controller.HelmReleaseController.close",
@@ -325,14 +323,6 @@ FLUX_LOCAL_FUNCS = {
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_ريليس_كونترولير_عند_هيلم_ريليس_اديد": "flux_local.helm_controller.controller.HelmReleaseController.on_helm_release_added",
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_كونترولير_إعداد": "flux_local.helm_controller.controller.HelmControllerConfig",
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_كونترولير_استثناء": "flux_local.helm_controller.controller.HelmControllerException",
-    "فلوكس_لوكال_هيلم_لوكال_جيت_ريبوسيتوري": "flux_local.helm.LocalGitRepository",
-    "فلوكس_لوكال_هيلم_هيلم": "flux_local.helm.Helm",
-    "فلوكس_لوكال_هيلم_هيلم_أضف_ريبو": "flux_local.helm.Helm.add_repo",
-    "فلوكس_لوكال_هيلم_هيلم_أضف_ريبوس": "flux_local.helm.Helm.add_repos",
-    "فلوكس_لوكال_هيلم_هيلم_تيمبلات": "flux_local.helm.Helm.template",
-    "فلوكس_لوكال_هيلم_هيلم_حدّث": "flux_local.helm.Helm.update",
-    "فلوكس_لوكال_هيلم_هيلم_هل_ينفاليد_لوكال_مسار": "flux_local.helm.Helm.is_invalid_local_path",
-    "فلوكس_لوكال_هيلم_يمبتي_ريجيستري_إعداد_ملف": "flux_local.helm.empty_registry_config_file",
     "فلوكس_لوكال_ورتشيستراتور_لودير_اقرأ_اكتيون": "flux_local.orchestrator.loader.ReadAction",
     "فلوكس_لوكال_ورتشيستراتور_لودير_حمّل_خيارات": "flux_local.orchestrator.loader.LoadOptions",
     "فلوكس_لوكال_ورتشيستراتور_لودير_ريساورك_لودير": "flux_local.orchestrator.loader.ResourceLoader",
@@ -423,20 +413,13 @@ FLUX_LOCAL_CONSTS = {
     "فلوكس_لوكال_مانيفيست_فلوكستوميز_دومين": "flux_local.manifest.FLUXTOMIZE_DOMAIN",
     "فلوكس_لوكال_مانيفيست_كوستوميز_KIND": "flux_local.manifest.KUSTOMIZE_KIND",
     "فلوكس_لوكال_مانيفيست_كوستوميز_دومين": "flux_local.manifest.KUSTOMIZE_DOMAIN",
-    "فلوكس_لوكال_هيلم_CRD_KIND": "flux_local.helm.CRD_KIND",
-    "فلوكس_لوكال_هيلم_GIT_ريبوسيتوري": "flux_local.helm.GIT_REPOSITORY",
-    "فلوكس_لوكال_هيلم_HELM_BIN": "flux_local.helm.HELM_BIN",
-    "فلوكس_لوكال_هيلم_HELM_REPO_KIND": "flux_local.helm.HELM_REPO_KIND",
-    "فلوكس_لوكال_هيلم_OCI_ريبوسيتوري": "flux_local.helm.OCI_REPOSITORY",
-    "فلوكس_لوكال_هيلم_REPO_TYPE_OCI": "flux_local.helm.REPO_TYPE_OCI",
-    "فلوكس_لوكال_هيلم_سيكريت_KIND": "flux_local.helm.SECRET_KIND",
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_إعداد_MAP_KIND": "flux_local.helm_controller.controller.CONFIG_MAP_KIND",
     "فلوكس_لوكال_هيلم_كونترولير_كونترولير_سيكريت_KIND": "flux_local.helm_controller.controller.SECRET_KIND",
     "فلوكس_لوكال_ورتشيستراتور_ورتشيستراتور_بوتستراب_GIT_REPO_تيمبلات": "flux_local.orchestrator.orchestrator.BOOTSTRAP_GIT_REPO_TEMPLATE",
     "فلوكس_لوكال_يماج_IMAGE_KEY": "flux_local.image.IMAGE_KEY",
 }
 
-IMPORT_MODULES = ['flux_local', 'flux_local.command', 'flux_local.config', 'flux_local.context', 'flux_local.exceptions', 'flux_local.git_repo', 'flux_local.helm', 'flux_local.helm_controller.artifact', 'flux_local.helm_controller.controller', 'flux_local.image', 'flux_local.kustomize', 'flux_local.kustomize_controller.artifact', 'flux_local.kustomize_controller.controller', 'flux_local.manifest', 'flux_local.orchestrator.loader', 'flux_local.orchestrator.orchestrator', 'flux_local.resource_diff', 'flux_local.source_controller.artifact', 'flux_local.source_controller.cache', 'flux_local.source_controller.controller', 'flux_local.source_controller.git', 'flux_local.source_controller.oci', 'flux_local.source_controller.secret', 'flux_local.store.artifact', 'flux_local.store.in_memory', 'flux_local.store.status', 'flux_local.store.store', 'flux_local.store.watcher', 'flux_local.task.context', 'flux_local.task.service', 'flux_local.tool.build', 'flux_local.tool.build_kustomization', 'flux_local.tool.diagnostics', 'flux_local.tool.diff', 'flux_local.tool.format', 'flux_local.tool.get', 'flux_local.tool.selector', 'flux_local.values', 'flux_local.visitor']
+IMPORT_MODULES = ["flux_local", "flux_local.command", "flux_local.config", "flux_local.context", "flux_local.exceptions", "flux_local.git_repo", "flux_local.helm_controller.artifact", "flux_local.helm_controller.controller", "flux_local.image", "flux_local.kustomize", "flux_local.kustomize_controller.artifact", "flux_local.kustomize_controller.controller", "flux_local.manifest", "flux_local.orchestrator.loader", "flux_local.orchestrator.orchestrator", "flux_local.resource_diff", "flux_local.source_controller.artifact", "flux_local.source_controller.cache", "flux_local.source_controller.controller", "flux_local.source_controller.git", "flux_local.source_controller.oci", "flux_local.source_controller.secret", "flux_local.store.artifact", "flux_local.store.in_memory", "flux_local.store.status", "flux_local.store.store", "flux_local.store.watcher", "flux_local.task.context", "flux_local.task.service", "flux_local.tool.build", "flux_local.tool.build_kustomization", "flux_local.tool.diagnostics", "flux_local.tool.diff", "flux_local.tool.format", "flux_local.tool.get", "flux_local.tool.selector", "flux_local.values", "flux_local.visitor"]
 IMPORT_CHECK = r"(?<![\w.])(?:flux_local)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
