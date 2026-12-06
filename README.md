@@ -24,7 +24,7 @@ pip install flux_local
 
 ## الكلمات اللي بتضيفها
 
-**422 عنصراً عربياً** (الدوال: 351، الثوابت: 71).
+**405 عنصراً عربياً** (الدوال: 341، الثوابت: 64).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -332,8 +332,6 @@ pip install flux_local
 | `فلوكس_لوكال_مانيفيست_هيلم_ريليس_إلى_قاموس` | `flux_local.manifest.HelmRelease.to_dict` | دالة |
 | `فلوكس_لوكال_مانيفيست_هيلم_ريليس_بارس_دوك` | `flux_local.manifest.HelmRelease.parse_doc` | دالة |
 | `فلوكس_لوكال_مانيفيست_هيلم_ريليس_فروم_قاموس` | `flux_local.manifest.HelmRelease.from_dict` | دالة |
-| `فلوكس_لوكال_هيلم_خيارات` | `flux_local.helm.Options` | دالة |
-| `فلوكس_لوكال_هيلم_ريبوسيتوري_إعداد` | `flux_local.helm.RepositoryConfig` | دالة |
 | `فلوكس_لوكال_هيلم_كونترولير_ارتيفاكت_هيلم_ريليس_ارتيفاكت` | `flux_local.helm_controller.artifact.HelmReleaseArtifact` | دالة |
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_ريليس_كونترولير` | `flux_local.helm_controller.controller.HelmReleaseController` | دالة |
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_ريليس_كونترولير_أغلق` | `flux_local.helm_controller.controller.HelmReleaseController.close` | دالة |
@@ -344,14 +342,6 @@ pip install flux_local
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_ريليس_كونترولير_عند_هيلم_ريليس_اديد` | `flux_local.helm_controller.controller.HelmReleaseController.on_helm_release_added` | دالة |
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_كونترولير_إعداد` | `flux_local.helm_controller.controller.HelmControllerConfig` | دالة |
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_هيلم_كونترولير_استثناء` | `flux_local.helm_controller.controller.HelmControllerException` | دالة |
-| `فلوكس_لوكال_هيلم_لوكال_جيت_ريبوسيتوري` | `flux_local.helm.LocalGitRepository` | دالة |
-| `فلوكس_لوكال_هيلم_هيلم` | `flux_local.helm.Helm` | دالة |
-| `فلوكس_لوكال_هيلم_هيلم_أضف_ريبو` | `flux_local.helm.Helm.add_repo` | دالة |
-| `فلوكس_لوكال_هيلم_هيلم_أضف_ريبوس` | `flux_local.helm.Helm.add_repos` | دالة |
-| `فلوكس_لوكال_هيلم_هيلم_تيمبلات` | `flux_local.helm.Helm.template` | دالة |
-| `فلوكس_لوكال_هيلم_هيلم_حدّث` | `flux_local.helm.Helm.update` | دالة |
-| `فلوكس_لوكال_هيلم_هيلم_هل_ينفاليد_لوكال_مسار` | `flux_local.helm.Helm.is_invalid_local_path` | دالة |
-| `فلوكس_لوكال_هيلم_يمبتي_ريجيستري_إعداد_ملف` | `flux_local.helm.empty_registry_config_file` | دالة |
 | `فلوكس_لوكال_ورتشيستراتور_لودير_اقرأ_اكتيون` | `flux_local.orchestrator.loader.ReadAction` | دالة |
 | `فلوكس_لوكال_ورتشيستراتور_لودير_حمّل_خيارات` | `flux_local.orchestrator.loader.LoadOptions` | دالة |
 | `فلوكس_لوكال_ورتشيستراتور_لودير_ريساورك_لودير` | `flux_local.orchestrator.loader.ResourceLoader` | دالة |
@@ -439,13 +429,6 @@ pip install flux_local
 | `فلوكس_لوكال_مانيفيست_فلوكستوميز_دومين` | `flux_local.manifest.FLUXTOMIZE_DOMAIN` | ثابت |
 | `فلوكس_لوكال_مانيفيست_كوستوميز_KIND` | `flux_local.manifest.KUSTOMIZE_KIND` | ثابت |
 | `فلوكس_لوكال_مانيفيست_كوستوميز_دومين` | `flux_local.manifest.KUSTOMIZE_DOMAIN` | ثابت |
-| `فلوكس_لوكال_هيلم_CRD_KIND` | `flux_local.helm.CRD_KIND` | ثابت |
-| `فلوكس_لوكال_هيلم_GIT_ريبوسيتوري` | `flux_local.helm.GIT_REPOSITORY` | ثابت |
-| `فلوكس_لوكال_هيلم_HELM_BIN` | `flux_local.helm.HELM_BIN` | ثابت |
-| `فلوكس_لوكال_هيلم_HELM_REPO_KIND` | `flux_local.helm.HELM_REPO_KIND` | ثابت |
-| `فلوكس_لوكال_هيلم_OCI_ريبوسيتوري` | `flux_local.helm.OCI_REPOSITORY` | ثابت |
-| `فلوكس_لوكال_هيلم_REPO_TYPE_OCI` | `flux_local.helm.REPO_TYPE_OCI` | ثابت |
-| `فلوكس_لوكال_هيلم_سيكريت_KIND` | `flux_local.helm.SECRET_KIND` | ثابت |
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_إعداد_MAP_KIND` | `flux_local.helm_controller.controller.CONFIG_MAP_KIND` | ثابت |
 | `فلوكس_لوكال_هيلم_كونترولير_كونترولير_سيكريت_KIND` | `flux_local.helm_controller.controller.SECRET_KIND` | ثابت |
 | `فلوكس_لوكال_ورتشيستراتور_ورتشيستراتور_بوتستراب_GIT_REPO_تيمبلات` | `flux_local.orchestrator.orchestrator.BOOTSTRAP_GIT_REPO_TEMPLATE` | ثابت |
