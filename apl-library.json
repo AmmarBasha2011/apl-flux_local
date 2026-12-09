@@ -1,20 +1,20 @@
 {
-  "name": "flux_local",
-  "package": "flux_local",
-  "version": "1.0.0",
-  "title": "مكتبة flux_local — مكتبة flux_local للغة APL للغة APL",
-  "description": "مكتبة flux_local للغة APL. كلمات عربية للغة APL تلف حزمة flux_local.",
-  "entry": "flux_local_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flux_local"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flux_local"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flux_local"
+ "name": "flux_local",
+ "package": "flux_local",
+ "version": "1.0.0",
+ "title": "مكتبة flux_local للغة APL",
+ "description": "مكتبة flux_local للغة APL. كلمات عربية للغة APL تلف حزمة flux_local.",
+ "entry": "flux_local_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flux_local"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flux_local"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flux_local"
 }
