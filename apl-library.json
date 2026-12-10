@@ -3,7 +3,7 @@
  "package": "flux_local",
  "version": "1.0.0",
  "title": "مكتبة flux_local للغة APL",
- "description": "مكتبة flux_local للغة APL. كلمات عربية للغة APL تلف حزمة flux_local.",
+ "description": "أدوات مهجورة لإدارة مستودع flux محلي بأسماء عربية: إعدادات Kustomization وHelm.",
  "entry": "flux_local_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
